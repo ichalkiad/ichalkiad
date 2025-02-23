@@ -1,5 +1,5 @@
 
-## Hi, <span style="color:blue"> I'm Yannis </span>. 👋
+## Hi, [I'm Yannis](https://www.linkedin.com/in/imchalkiadakis)👋. 
 
 Intro
 
