@@ -1,0 +1,26 @@
+# Repositories for the profile grid: the first 9 are shown, left to right, top to bottom.
+# Move lines to change the grid. Public repositories you create are added at the bottom,
+# and ones you delete or make private are removed. Add others' repositories as owner/repo.
+# This file is rewritten by scripts/make_cards.py, so comments other than these are dropped.
+- llm-compressor
+- lm-evaluation-harness
+- apertus-axscript-edge
+- causal_agribusiness
+- ardlmidasdnn
+- llm-inference-optimization
+- cryptogpcausality
+- ideal
+- covid19modelrisk
+# --- entries below this line are not shown ---
+- cscs-docs
+- dataLLMrec
+- datadescriptor_uselections2020
+- PyMstdnCollect
+- streamlitclimategpcausality
+- VW_challenge
+- model-compression-BNN
+- gazebo-pioneer-demo
+- lpda-acousticmodel-asr
+- tRustNN
+- RLSC_BaxterSimulation
+- preText
