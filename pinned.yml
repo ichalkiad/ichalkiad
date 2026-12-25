@@ -4,10 +4,10 @@
 # This file is rewritten by scripts/make_cards.py, so comments other than these are dropped.
 - llm-compressor
 - lm-evaluation-harness
+- llm-inference-optimization
 - apertus-axscript-edge
 - causal_agribusiness
 - ardlmidasdnn
-- llm-inference-optimization
 - cryptogpcausality
 - ideal
 - covid19modelrisk
